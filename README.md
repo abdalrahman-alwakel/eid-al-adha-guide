@@ -1,6 +1,6 @@
 # Eid al-Adha Guide
 
-دليل عشر ذي الحجة والأضحية والحج — a single-page Arabic site about the first ten days of Dhul Hijjah, the Udhiyah (sacrifice), Eid al-Adha and Hajj.
+A single-page Arabic site about the first ten days of Dhul Hijjah, the Udhiyah (sacrifice), Eid al-Adha and Hajj — دليل عشر ذي الحجة والأضحية والحج.
 
 <img src="preview.svg" alt="The top of the guide: the Kaaba, the title in gold Arabic calligraphy and the opening hadith" width="100%">
 
