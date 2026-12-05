@@ -2,7 +2,7 @@
 
 دليل عشر ذي الحجة والأضحية والحج — a single-page Arabic site about the first ten days of Dhul Hijjah, the Udhiyah (sacrifice), Eid al-Adha and Hajj.
 
-<img src="preview.png" alt="The top of the guide: the Kaaba, the title in gold Arabic calligraphy and the opening hadith" width="100%">
+<img src="preview.svg" alt="The top of the guide: the Kaaba, the title in gold Arabic calligraphy and the opening hadith" width="100%">
 
 `HTML` · `CSS` · `JavaScript` · no build step
 
@@ -40,7 +40,7 @@ Download `index.html` and open it in a browser, or visit the live site above.
 ```text
 eid-al-adha-guide/
 ├── index.html   # the whole site
-├── preview.png  # screenshot used in this README
+├── preview.svg  # screenshot used in this README
 └── README.md
 ```
 
